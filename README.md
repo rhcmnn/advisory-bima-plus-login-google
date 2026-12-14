@@ -22,6 +22,10 @@ Saya tidak mengubah data, tidak membeli paket, tidak menukar poin, dan tidak tra
 - 07 Okt: 3Care membalas. Menurut mereka fitur ini berfungsi normal dan bukan kerentanan sistem. Sambungan akun Google ke nomor itu dilepas.
 - 7 Okt: saya balas bahwa data di akun itu terus berubah, berarti akunnya masih dipakai pemiliknya, dan minta ditinjau ulang oleh tim keamanan.
 
+## Apresiasi
+
+Lewat email, Indosat mengucapkan terima kasih dan menghargai itikad baik saya. Tapi sampai laporan ini ditulis, belum ada penghargaan resmi atas laporan ini. Saya tidak mengejar hadiahnya. Hanya saja, kalau pelapor yang jujur dan tidak mengubah apa pun malah merasa tidak dianggap, lama-lama orang malas melapor, dan yang rugi akhirnya pelanggan juga.
+
 ## Catatan saya
 
 Terima kasih Indosat sudah menindaklanjuti dan melepas akun itu. Tapi kalau masalahnya ada di cara nomor bekas dipakai ulang, melepas satu akun belum menyelesaikan apa-apa. Orang lain bisa saja mengalami hal yang sama dan tidak sadar.
