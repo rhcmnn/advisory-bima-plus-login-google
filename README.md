@@ -1,4 +1,4 @@
-# Login dengan Google di BimaTRI Masuk ke Akun Pelanggan Lain
+# Broken Authentication in BimaTRI: Google Login Led Me into Another Customer's Account
 
 Aminur Rochman. Dilaporkan ke Indosat Ooredoo Hutchison (Tri) pada 20 September 2026.
 
